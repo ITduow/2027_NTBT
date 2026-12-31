@@ -25,5 +25,6 @@ Import repository `ITduow/2027_NTBT` vào Vercel, chọn framework preset **Othe
 - Ba tấm thẻ thông điệp may mắn để lựa chọn, tiếp nối bằng màn pháo hoa cuối.
 - Tạo thiệp PNG 1080 × 1440, hỗ trợ chia sẻ qua thiết bị hoặc tải xuống.
 - Có chế độ giảm chuyển động theo thiết lập hệ thống.
+- Font Playfair Display (SIL Open Font License) được lưu cùng website, gồm bản thường và nghiêng có hỗ trợ đầy đủ dấu tiếng Việt. Xem giấy phép tại `fonts/OFL-PlayfairDisplay.txt`.
 - Pháo hoa tối ưu điện thoại: giới hạn độ phân giải, vẽ hạt theo nhóm, tự động điều chỉnh chất lượng khi khung hình chậm, dừng vòng lặp ở màn hình tĩnh và khi chuyển tab. Các màn chúc năm mới và kết thúc tự động bắn pháo hoa liên tục cho đến khi người dùng chuyển màn.
 - Tiếng pháo nổ và tiếng lách tách đồng bộ từng vụ nổ được tổng hợp một lần với Web Audio, không cần tải thêm tệp. Bật/tắt tiếng pháo trong hộp Âm thanh.
