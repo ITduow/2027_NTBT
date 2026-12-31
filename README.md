@@ -22,7 +22,8 @@ Import repository `ITduow/2027_NTBT` vào Vercel, chọn framework preset **Othe
 - Đồng hồ đếm ngược đến 00:00 ngày 01/01/2027 theo múi giờ Việt Nam.
 - Đếm ngược 5 giây và pháo hoa hạt 3D với chiếu phối cảnh, quỹ đạo vật lý, màu sắc và hình trái tim.
 - Năm lời chúc, hộp quà, thư riêng và màn pháo hoa kết thúc.
-- Ba tấm thẻ thông điệp may mắn để lựa chọn, và đèn điều ước thả lên bầu trời; nội dung điều ước chỉ nằm trong phiên trình duyệt.
+- Ba tấm thẻ thông điệp may mắn để lựa chọn, tiếp nối bằng màn pháo hoa cuối.
 - Tạo thiệp PNG 1080 × 1440, hỗ trợ chia sẻ qua thiết bị hoặc tải xuống.
 - Có chế độ giảm chuyển động theo thiết lập hệ thống.
-- Pháo hoa tối ưu điện thoại: giới hạn độ phân giải, vẽ hạt theo nhóm, giảm chất lượng tự động khi khung hình chậm, dừng vòng lặp ở màn hình tĩnh và khi chuyển tab. Có nút Hiệu ứng nhẹ để bật thủ công.
+- Pháo hoa tối ưu điện thoại: giới hạn độ phân giải, vẽ hạt theo nhóm, tự động điều chỉnh chất lượng khi khung hình chậm, dừng vòng lặp ở màn hình tĩnh và khi chuyển tab. Các màn chúc năm mới và kết thúc tự động bắn pháo hoa liên tục cho đến khi người dùng chuyển màn.
+- Tiếng pháo nổ và tiếng lách tách đồng bộ từng vụ nổ được tổng hợp một lần với Web Audio, không cần tải thêm tệp. Bật/tắt tiếng pháo trong hộp Âm thanh.
