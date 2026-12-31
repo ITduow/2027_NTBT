@@ -19,7 +19,9 @@ Import repository `ITduow/2027_NTBT` vào Vercel, chọn framework preset **Othe
 ## Trải nghiệm
 
 - Phong thư và giao diện đêm giao thừa thân thiện với điện thoại.
+- Đồng hồ đếm ngược đến 00:00 ngày 01/01/2027 theo múi giờ Việt Nam.
 - Đếm ngược 5 giây và pháo hoa hạt 3D với chiếu phối cảnh, quỹ đạo vật lý, màu sắc và hình trái tim.
 - Năm lời chúc, hộp quà, thư riêng và màn pháo hoa kết thúc.
+- Ba tấm thẻ thông điệp may mắn để lựa chọn, và đèn điều ước thả lên bầu trời; nội dung điều ước chỉ nằm trong phiên trình duyệt.
 - Tạo thiệp PNG 1080 × 1440, hỗ trợ chia sẻ qua thiết bị hoặc tải xuống.
 - Có chế độ giảm chuyển động theo thiết lập hệ thống.
