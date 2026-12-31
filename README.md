@@ -25,3 +25,4 @@ Import repository `ITduow/2027_NTBT` vào Vercel, chọn framework preset **Othe
 - Ba tấm thẻ thông điệp may mắn để lựa chọn, và đèn điều ước thả lên bầu trời; nội dung điều ước chỉ nằm trong phiên trình duyệt.
 - Tạo thiệp PNG 1080 × 1440, hỗ trợ chia sẻ qua thiết bị hoặc tải xuống.
 - Có chế độ giảm chuyển động theo thiết lập hệ thống.
+- Pháo hoa tối ưu điện thoại: giới hạn độ phân giải, vẽ hạt theo nhóm, giảm chất lượng tự động khi khung hình chậm, dừng vòng lặp ở màn hình tĩnh và khi chuyển tab. Có nút Hiệu ứng nhẹ để bật thủ công.
